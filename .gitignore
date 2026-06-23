@@ -1,0 +1,37 @@
+# Compiled binaries and executables
+game
+game.exe
+test_game
+test_game.exe
+bird_sim
+bird_sim.exe
+
+# Object files
+*.o
+
+# Libraries and archives
+*.lib
+*.a
+*.la
+*.lo
+
+# Coverage and profiling files
+*.gcov
+*.gcda
+*.gcno
+results.coverage
+coverage/
+
+# Generated documentation
+docs/code/html/
+docs/code/latex/
+
+# IDE / Editor configurations
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary / backup files
+*~
+\#*
+.\#*
